@@ -3,6 +3,7 @@ const SOCIAL_LINKS = {
   github: "https://github.com/nirajshresthaa-spidey",
   linkedin: "", // Add your LinkedIn profile URL
   facebook: ""  // Add your Facebook profile URL
+  instagram: "https://www.instagram.com/nirajshresthaaa/"
 };
 
 document.addEventListener("DOMContentLoaded", () => {
